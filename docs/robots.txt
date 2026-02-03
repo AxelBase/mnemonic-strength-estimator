@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mnemonic-strength-estimator.vercel.app/sitemap.xml

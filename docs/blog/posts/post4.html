@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>AxelBase – Mnemonic Estimator</title>
+    <link rel="icon" href="../../AxelLab-Logo.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    
+		<link href="../../_app/immutable/assets/0.nCZR5fUx.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/7.Du42iHbq.css" rel="stylesheet">
+		<link rel="modulepreload" href="../../_app/immutable/entry/start.KVtnN1jp.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/B_ZOQ7O2.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/BcbkI_ow.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/BgstQlbz.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/DIweN9Ga.js">
+		<link rel="modulepreload" href="../../_app/immutable/entry/app.Dw4Yrp_b.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/C_3OgNcu.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/ByA3jrdm.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/CP0ervEM.js">
+		<link rel="modulepreload" href="../../_app/immutable/nodes/0.C6-6Ghz4.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/QdDgeWJR.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/aj6EWRgS.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/BaVfiRny.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/6-gPRiWG.js">
+		<link rel="modulepreload" href="../../_app/immutable/nodes/7.Cy1YLxgu.js">
+		<link rel="modulepreload" href="../../_app/immutable/chunks/-5K36xJq.js"><!--led0iy--><meta name="description" content="Explore the most frequent human-introduced patterns that reduce mnemonic strength and how the estimator identifies them to help you avoid dangerous choices."/> <meta property="og:title" content="Common Predictable Patterns That Weaken Your Seed"/> <meta property="og:description" content="Explore the most frequent human-introduced patterns that reduce mnemonic strength and how the estimator identifies them to help you avoid dangerous choices."/> <meta property="og:url" content="../../blog/posts/post4"/> <meta property="og:type" content="article"/> <meta name="twitter:card" content="summary_large_image"/><!----><title>Common Predictable Patterns That Weaken Your Seed</title>
+  </head>
+  <body data-bs-theme="dark"> <div style="display: contents"><!--[--><!--[--><!----><header class="fixed-top p-3 w-100" style="z-index: 1040;"><nav class="container glass-card rounded-pill px-4 py-2 d-flex justify-content-between align-items-center"><div class="d-flex align-items-center gap-2"><a href="../../" class="d-flex align-items-center gap-2 text-decoration-none hover-scale me-2 svelte-12qhfyh"><img src="../../AxelLab-Logo.ico" alt="Logo" style="height: 35px;"/> <span class="fw-bold fs-5 d-none d-sm-inline" style="color: var(--brand-red)">AxelBase</span></a> <div class="position-relative"><button class="bmac-button d-flex align-items-center gap-2 text-white border-0 px-3 py-2 rounded-pill shadow-sm svelte-12qhfyh" aria-label="Support options"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M2,21V19H20V21H2M20,8V5H4V8H20M20,10H4V13C4,14.38 4.5,15.63 5.31,16.58L11.64,19H12.36L18.69,16.58C19.5,15.63 20,14.38 20,13V10M16,2H8V4H16V2Z"></path></svg> <span class="d-none d-md-inline fw-semibold">Buy me a Coffee</span> <span class="d-md-none fw-semibold">Coffee</span></button> <!--[!--><!--]--></div></div> <div class="d-flex align-items-center gap-3"><ul class="nav d-none d-lg-flex align-items-center gap-3"><li><a class="nav-link-custom svelte-12qhfyh" href="../../">Home</a></li> <li><a class="nav-link-custom svelte-12qhfyh" href="../../#about">About</a></li> <li><a class="nav-link-custom svelte-12qhfyh" href="../../#faq">FAQ</a></li> <li><a class="btn-red text-sm" href="../../blog">Blog</a></li></ul> <button class="theme-toggle shadow-sm svelte-12qhfyh" aria-label="Toggle Theme"><i class="bi bi-moon-stars-fill"></i></button></div></nav></header> <main class="container" style="padding-top: 100px;"><!--[--><!----><div class="container fade-in post-layout svelte-led0iy"><div class="breadcrumbs svelte-led0iy"><a href="../../blog" class="svelte-led0iy">Blog</a> <span>/</span> <p class="svelte-led0iy">Common Predictable Patterns</p></div> <article class="prose svelte-led0iy"><h1 class="svelte-led0iy">Common Predictable Patterns That Weaken Your Seed</h1> <p class="post-meta svelte-led0iy">Published: February 18, 2026</p> <p class="svelte-led0iy">Even when people use the full twenty-four words from the BIP-39 list, the phrase can still be dramatically weaker than it appears if it contains patterns that humans tend to create. These patterns shrink the number of possible combinations an attacker needs to test, sometimes by orders of magnitude. The estimator detects several of the most common ones and applies penalties to reflect their real impact on security.</p> <h2 class="svelte-led0iy">Repeating Words or Short Word Sets</h2> <p class="svelte-led0iy">Using the same word multiple times or drawing from only a small subset of the two thousand forty-eight possible words is one of the easiest mistakes. Each repeated word removes possibilities from the keyspace. If half the phrase repeats the same few terms the effective strength can drop far below the nominal entropy level. The tool measures uniqueness and reduces the score accordingly when repetition is detected.</p> <h2 class="svelte-led0iy">Sequential Ordering from the Word List</h2> <p class="svelte-led0iy">Some users pick words that appear consecutively in the official BIP-39 word list, such as abandon, ability, able, about, and so on. Because the list is sorted, this creates a very narrow and guessable path. The estimator checks for strict ascending sequences and applies a significant penalty when it finds them, as these phrases are among the fastest to crack.</p> <h2 class="svelte-led0iy">Alphabetical or Reverse Alphabetical Sorting</h2> <p class="svelte-led0iy">Arranging words in alphabetical order or reverse order is another frequent human habit when trying to remember or organize a phrase. While it may feel logical to the owner, it is trivial for software to test every possible sorted permutation. The tool identifies this structure and lowers the strength rating to warn that the phrase is far less random than its word count suggests.</p> <h2 class="svelte-led0iy">Other Subtle Weaknesses</h2> <p class="svelte-led0iy">Less obvious patterns include choosing words that start with the same letter, follow a theme such as animals or colors, or match a personal mnemonic device like a sentence or song lyric. These reduce randomness in ways that are harder to quantify but still meaningful. The estimator focuses on the most exploitable and measurable cases while reminding users that any non-random generation method carries risk.</p> <p class="svelte-led0iy">Whenever the tool applies a pattern penalty it shows the adjustment clearly. This transparency helps you understand exactly why a high word-count phrase still receives a low or moderate rating and motivates you to generate a truly random replacement.</p> <p class="italic-note svelte-led0iy">The best seed phrases have no detectable structure at all. If a pattern is obvious to you, it is likely obvious to an attacker as well.</p></article></div><!----><!--]--></main> <footer class="fixed-bottom py-2 glass-card rounded-0 border-0 border-top"><div class="container d-flex flex-column flex-md-row justify-content-between align-items-center small"><span class="text-muted">© 2026 AxelBase Mnemonic Strength Estimator</span> <div class="d-flex gap-3"><a href="../../privacy" class="footer-link svelte-12qhfyh">Privacy Policy</a> <a href="../../terms" class="footer-link svelte-12qhfyh">Terms &amp; Conditions</a></div></div></footer><!----><!--]--> <!--[!--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_1509z1y = {
+						base: new URL("../..", location).pathname.slice(0, -1),
+						assets: "/mnemonic-strength-estimator"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../_app/immutable/entry/start.KVtnN1jp.js"),
+						import("../../_app/immutable/entry/app.Dw4Yrp_b.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 7],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
